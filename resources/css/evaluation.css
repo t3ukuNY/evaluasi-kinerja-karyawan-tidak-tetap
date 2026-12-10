@@ -1,0 +1,250 @@
+.evaluation-scope {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+.evaluation-scope > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #8a9e78;
+}
+.evaluation-scope label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 9px;
+    color: #96a48a;
+}
+.workforce .evaluation-scope select {
+    font-size: 11px;
+    border: 1px solid #e2e8da;
+    background-color: white;
+    border-radius: 5px;
+    min-width: 145px;
+    padding: 7px 28px 7px 9px;
+    color: #5b754d;
+}
+.evaluation-scope > span {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 10px;
+    color: #8a9a7c;
+}
+.evaluation-scope b {
+    font-size: 17px;
+    font-weight: 500;
+    color: #567345;
+}
+.evaluation-scope .evaluation-coverage {
+    margin-left: auto;
+    font-size: 9px;
+    color: #73965c;
+}
+.evaluation-employee-picker {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+.evaluation-employee-picker > label {
+    font-size: 11px;
+    color: #697d59;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.evaluation-employee-picker .table-search {
+    height: 38px;
+    border-color: #dfe7d7;
+}
+.evaluation-employee-picker .table-search input {
+    width: 100%;
+    font-size: 11px;
+}
+.workforce .evaluation-employee-picker select {
+    border: 1px solid #dfe7d7;
+    border-radius: 5px;
+    min-height: 39px;
+    padding: 9px 25px 9px 10px;
+    background-color: white;
+    color: #4a6140;
+    font-size: 11px;
+    width: 100%;
+}
+.evaluation-workspace .form-grid select {
+    appearance: none;
+    min-height: 39px;
+}
+.evaluation-replace {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    margin-top: 22px;
+    cursor: pointer;
+}
+.evaluation-replace input {
+    margin-top: 4px;
+    accent-color: #527c42;
+}
+.evaluation-replace strong {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: #667f54;
+}
+.evaluation-replace small {
+    display: block;
+    font-size: 10px;
+    line-height: 1.8;
+    color: #94a285;
+    margin-top: 4px;
+}
+.evaluation-person .employee-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+.evaluation-person > p {
+    line-height: 1.8;
+    margin-top: 8px;
+}
+.evaluation-person-location {
+    color: #8a9f78;
+    font-size: 11px;
+    line-height: 2.2;
+    margin: 20px 0 25px;
+}
+.evaluation-person-location svg {
+    display: inline;
+    vertical-align: middle;
+    margin-right: 7px;
+}
+.evaluation-person .evaluation-history {
+    max-height: 340px;
+}
+.evaluation-person .evaluation-history > div {
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.evaluation-person .evaluation-history p {
+    font-size: 10px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+.evaluation-person .evaluation-history > div > span {
+    max-width: 85%;
+}
+.evaluation-person .evaluation-history b {
+    font-size: 18px;
+}
+.evaluation-target {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background: #f0f5e9;
+    border: 1px solid #e3ecd9;
+    padding: 13px 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    color: #7d9768;
+}
+.evaluation-target strong {
+    font-size: 12px;
+    font-weight: 500;
+    color: #617f4e;
+}
+.evaluation-target p {
+    font-size: 10px;
+    color: #95a686;
+    margin-top: 3px;
+}
+.evaluation-upload {
+    margin-top: 20px;
+}
+.evaluation-workspace .pkwt-template > button {
+    margin-left: auto;
+}
+.evaluation-workspace .form-grid {
+    margin-top: 20px;
+}
+.evaluation-workspace .pkwt-import-layout {
+    grid-template-columns: minmax(0, 1.65fr) minmax(250px, 1fr);
+}
+@media (max-width: 1100px) {
+    .evaluation-scope {
+        gap: 15px;
+    }
+    .evaluation-scope .evaluation-coverage {
+        margin-left: 0;
+    }
+    .evaluation-workspace .pkwt-import-layout {
+        grid-template-columns: 1fr;
+    }
+    .evaluation-person .evaluation-history {
+        max-height: 300px;
+    }
+    .evaluation-person .evaluation-history > div > span {
+        max-width: 90%;
+    }
+}
+@media (max-width: 700px) {
+    .evaluation-scope {
+        padding: 15px;
+        gap: 13px;
+    }
+    .evaluation-scope > div {
+        width: 100%;
+        gap: 9px;
+    }
+    .evaluation-scope label {
+        flex: 1;
+    }
+    .workforce .evaluation-scope select {
+        width: 100%;
+        font-size: 10px;
+    }
+    .evaluation-scope > span {
+        font-size: 9px;
+    }
+    .evaluation-scope .evaluation-coverage {
+        width: 100%;
+        font-size: 8px;
+    }
+    .evaluation-employee-picker > label {
+        font-size: 10px;
+    }
+    .workforce .evaluation-employee-picker select {
+        font-size: 10px;
+    }
+    .evaluation-replace strong {
+        font-size: 10px;
+    }
+    .evaluation-replace small {
+        font-size: 9px;
+    }
+    .evaluation-target strong {
+        font-size: 11px;
+    }
+    .evaluation-target p {
+        font-size: 9px;
+    }
+    .evaluation-target > svg {
+        flex-shrink: 0;
+    }
+    .evaluation-workspace .pkwt-template > button {
+        margin-left: 34px;
+    }
+    .evaluation-workspace .pkwt-import-footer .button {
+        font-size: 9px;
+    }
+    .evaluation-person .evaluation-history p {
+        font-size: 10px;
+    }
+}
